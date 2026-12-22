@@ -4,6 +4,8 @@
 
 # Talk to your PC. It answers. Then it does the work.
 
+> **IAultron** is a personal OpenUltron build for Windows, combining a browser-based interface, Brazilian Portuguese voice, local Ollama models, and cloud models routed through OmniRoute. It can search the web, use browser and PC tools, and keep useful information in memory.
+
 ### One free, open-source Windows app: a full voice assistant **and** Pilot, an AI that drives your PC by voice. A free alternative to OpenAI's Skydive.
 
 | 🎙️ **Ask it anything** | 🖱️ **Let it take the mouse** |
